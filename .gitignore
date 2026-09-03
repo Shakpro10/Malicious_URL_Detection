@@ -1,0 +1,70 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==============================
+# Virtual environments
+# ==============================
+venv/
+env/
+.venv/
+.env
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ==============================================================================
+# Raw / intermediate datasets
+# (site_1.csv..site_10.csv, cleaned_dataset.csv, preprocessed_features.csv,
+# URL_dataset.csv, Phishing_URLs.csv, etc. — regenerate via
+# dataset_preprocessed.ipynb / feature_engineering.ipynb instead of committing)
+# ==============================================================================
+dataset/
+*.csv.gz
+
+# ==========================================================================
+# tldextract cache (created by feature_pipeline.py -> cache_dir="tld_cache")
+# ==========================================================================
+tld_cache/
+
+# ===========================================
+# Generated prediction outputs
+# (written by model_test.py / tflite_test.py)
+# ===========================================
+prediction/*.csv
+predictions_tuned/*.csv
+
+# ========================================================================
+# Large trained model artifacts
+# model_artifact/ and model_artifact_fine_tuned/ (h5/keras/tflite/pkl) are
+# tracked by default since they're committed deliverables of this repo.
+# If they grow too large for plain git, use Git LFS instead of ignoring
+# them outright:
+#   git lfs track "*.h5" "*.keras" "*.tflite" "*.pkl"
+# ========================================================================
+
+# ==============================
+# OS / editor cruft
+# ==============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ==============================
+# Logs
+# ==============================
+*.log

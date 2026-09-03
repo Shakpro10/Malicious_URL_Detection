@@ -1,0 +1,1298 @@
+[
+    {
+        "feature_name": "suspicious_word_count",
+        "feature_type": "structural",
+        "feature_importance": 0.08279594295968785,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "path_to_url_ratio",
+        "feature_type": "structural",
+        "feature_importance": 0.0737770021827504,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "domain_entropy",
+        "feature_type": "structural",
+        "feature_importance": 0.07343699621394227,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "url_entropy",
+        "feature_type": "structural",
+        "feature_importance": 0.06724302946748463,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "www_count",
+        "feature_type": "structural",
+        "feature_importance": 0.05981091067102157,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "digits_ratio",
+        "feature_type": "structural",
+        "feature_importance": 0.05666983422462337,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "domain_length",
+        "feature_type": "structural",
+        "feature_importance": 0.04350453288978014,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "fd_length",
+        "feature_type": "structural",
+        "feature_importance": 0.039505050977601694,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "path_length",
+        "feature_type": "structural",
+        "feature_importance": 0.03787798927327132,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "letter_count",
+        "feature_type": "structural",
+        "feature_importance": 0.033911854008958506,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "dash_count",
+        "feature_type": "structural",
+        "feature_importance": 0.03229999397844434,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "tld_length",
+        "feature_type": "structural",
+        "feature_importance": 0.03159025979450581,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "url_length",
+        "feature_type": "structural",
+        "feature_importance": 0.02868067283553284,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_https",
+        "feature_type": "structural",
+        "feature_importance": 0.028662986191051593,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "dot_count",
+        "feature_type": "structural",
+        "feature_importance": 0.0285141464820977,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_http",
+        "feature_type": "structural",
+        "feature_importance": 0.02842281361507602,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "count_php",
+        "feature_type": "structural",
+        "feature_importance": 0.026198085883368995,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_php_extension",
+        "feature_type": "structural",
+        "feature_importance": 0.026035843571889865,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "num_subdirectories",
+        "feature_type": "structural",
+        "feature_importance": 0.021687231834441493,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "slash_count",
+        "feature_type": "structural",
+        "feature_importance": 0.02140287292841642,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "subdomain_count",
+        "feature_type": "structural",
+        "feature_importance": 0.018272314096341422,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_suspicious_tld",
+        "feature_type": "structural",
+        "feature_importance": 0.013815257279650035,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "underscore_count",
+        "feature_type": "structural",
+        "feature_importance": 0.013005908255227894,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_subdomain",
+        "feature_type": "structural",
+        "feature_importance": 0.011378898080674852,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "query_length",
+        "feature_type": "structural",
+        "feature_importance": 0.010863456018171378,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "query_to_url_ratio",
+        "feature_type": "structural",
+        "feature_importance": 0.009115072061557195,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "equal_count",
+        "feature_type": "structural",
+        "feature_importance": 0.00836602457893645,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_high_trust_tld",
+        "feature_type": "structural",
+        "feature_importance": 0.008348488574780181,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_htm",
+        "feature_type": "structural",
+        "feature_importance": 0.007787507017549266,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "num_special_chars",
+        "feature_type": "structural",
+        "feature_importance": 0.007460745796233411,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_html",
+        "feature_type": "structural",
+        "feature_importance": 0.006147894205409225,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_org_domain",
+        "feature_type": "structural",
+        "feature_importance": 0.006004633762759485,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "query_param_count",
+        "feature_type": "structural",
+        "feature_importance": 0.005575234294374275,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "ampersand_count",
+        "feature_type": "structural",
+        "feature_importance": 0.004850242482782918,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "short_url",
+        "feature_type": "structural",
+        "feature_importance": 0.004819295370859913,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_ip",
+        "feature_type": "structural",
+        "feature_importance": 0.004778332019998139,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "encoded_char_count",
+        "feature_type": "structural",
+        "feature_importance": 0.0027977429190261132,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "percent_count",
+        "feature_type": "structural",
+        "feature_importance": 0.002771449242122387,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "at_count",
+        "feature_type": "structural",
+        "feature_importance": 0.0022635367030928895,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "question_count",
+        "feature_type": "structural",
+        "feature_importance": 0.0022021152412381416,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "has_query",
+        "feature_type": "structural",
+        "feature_importance": 0.0021627546907437307,
+        "idf_score": NaN
+    },
+    {
+        "feature_name": "patraglobal",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 8.002105568414507
+    },
+    {
+        "feature_name": "bins",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.817866990630896
+    },
+    {
+        "feature_name": "login facebook",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.811050331651798
+    },
+    {
+        "feature_name": "halifax",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.696089309559425
+    },
+    {
+        "feature_name": "att",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.692462466978128
+    },
+    {
+        "feature_name": "pages dev",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.665085236410979
+    },
+    {
+        "feature_name": "weebly",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.60066903195144
+    },
+    {
+        "feature_name": "firebaseapp",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.599568720085432
+    },
+    {
+        "feature_name": "icu",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.5450000039642555
+    },
+    {
+        "feature_name": "gq",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.516260427616959
+    },
+    {
+        "feature_name": "atb",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.465625022440981
+    },
+    {
+        "feature_name": "web app",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.458596239510138
+    },
+    {
+        "feature_name": "org rfc",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.442176546334002
+    },
+    {
+        "feature_name": "ietf org",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.435932379932926
+    },
+    {
+        "feature_name": "ietf",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.431584546996822
+    },
+    {
+        "feature_name": "webcindario",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.40982123592924
+    },
+    {
+        "feature_name": "uk appspot",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.3935802774468105
+    },
+    {
+        "feature_name": "nextvrf location",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.392089742068749
+    },
+    {
+        "feature_name": "weeblysite",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.390898911323679
+    },
+    {
+        "feature_name": "nextvrf",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.346951784293777
+    },
+    {
+        "feature_name": "cn mim",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.319429687721858
+    },
+    {
+        "feature_name": "mim",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.230181663385937
+    },
+    {
+        "feature_name": "webmail",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.217593380337461
+    },
+    {
+        "feature_name": "boa",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.214096873278732
+    },
+    {
+        "feature_name": "pochtarefund xeq",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.185102213162694
+    },
+    {
+        "feature_name": "pochtarefund",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.184860053093706
+    },
+    {
+        "feature_name": "xeq",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.183891998807071
+    },
+    {
+        "feature_name": "mozi",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.170436726132601
+    },
+    {
+        "feature_name": "userid",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.1673389040436675
+    },
+    {
+        "feature_name": "step",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.141735626459951
+    },
+    {
+        "feature_name": "cf ipfs",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.131353712931342
+    },
+    {
+        "feature_name": "dropbox",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.122897486104229
+    },
+    {
+        "feature_name": "ipfs ipfs",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.080565480654209
+    },
+    {
+        "feature_name": "ga",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.0649807496375105
+    },
+    {
+        "feature_name": "ml",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.047944562484942
+    },
+    {
+        "feature_name": "billing",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 7.035772324054455
+    },
+    {
+        "feature_name": "artist",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.988513020945247
+    },
+    {
+        "feature_name": "fid",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.975466779371487
+    },
+    {
+        "feature_name": "component print",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.963946589483199
+    },
+    {
+        "feature_name": "gate",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.962200880573175
+    },
+    {
+        "feature_name": "wells",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.956789193612449
+    },
+    {
+        "feature_name": "dhl",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.8943973465586845
+    },
+    {
+        "feature_name": "facebook pages",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.892045893906047
+    },
+    {
+        "feature_name": "cibc",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.890240839264317
+    },
+    {
+        "feature_name": "false",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.888799137807177
+    },
+    {
+        "feature_name": "lyrics",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.87325339455668
+    },
+    {
+        "feature_name": "mylife",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.863900110097703
+    },
+    {
+        "feature_name": "tk",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.851679287612118
+    },
+    {
+        "feature_name": "rand",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.850638704791895
+    },
+    {
+        "feature_name": "details session",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.8288633051796115
+    },
+    {
+        "feature_name": "myspace",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.817396063164155
+    },
+    {
+        "feature_name": "banks",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.804071415656154
+    },
+    {
+        "feature_name": "account details",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.785060682521219
+    },
+    {
+        "feature_name": "linkedin pub",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.763858474870616
+    },
+    {
+        "feature_name": "topics",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.710326746768865
+    },
+    {
+        "feature_name": "websrc",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.6961166505035035
+    },
+    {
+        "feature_name": "directing",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.686067799873146
+    },
+    {
+        "feature_name": "imdb",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.659229313682007
+    },
+    {
+        "feature_name": "verify",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.64572231939701
+    },
+    {
+        "feature_name": "layout",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.635745422195434
+    },
+    {
+        "feature_name": "de index",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.619931526267637
+    },
+    {
+        "feature_name": "location",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.617731910313405
+    },
+    {
+        "feature_name": "office",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.6093899815971735
+    },
+    {
+        "feature_name": "dot",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.556348250662061
+    },
+    {
+        "feature_name": "customer",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.54058778605703
+    },
+    {
+        "feature_name": "link",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.499491229689994
+    },
+    {
+        "feature_name": "apple",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.486881945264095
+    },
+    {
+        "feature_name": "topic",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.4757394349659565
+    },
+    {
+        "feature_name": "sports",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.460369068526487
+    },
+    {
+        "feature_name": "content plugins",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.456154099167175
+    },
+    {
+        "feature_name": "dev",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.4395845757681585
+    },
+    {
+        "feature_name": "files",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.432142787460198
+    },
+    {
+        "feature_name": "css",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.4137210651782395
+    },
+    {
+        "feature_name": "fa",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.396512758218512
+    },
+    {
+        "feature_name": "eb",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.362427770790689
+    },
+    {
+        "feature_name": "dp",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.361577068910376
+    },
+    {
+        "feature_name": "dd",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.359453474992763
+    },
+    {
+        "feature_name": "fe",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.348168221014265
+    },
+    {
+        "feature_name": "verification",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.346805751590064
+    },
+    {
+        "feature_name": "ec",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.344504254601785
+    },
+    {
+        "feature_name": "exe",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.33101157455731
+    },
+    {
+        "feature_name": "tag",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.3304962434456735
+    },
+    {
+        "feature_name": "bankofamerica",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.3282319361793435
+    },
+    {
+        "feature_name": "montreal",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.327307104381421
+    },
+    {
+        "feature_name": "df",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.324435307535934
+    },
+    {
+        "feature_name": "dc",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.314752716473743
+    },
+    {
+        "feature_name": "submit id",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.310198744124407
+    },
+    {
+        "feature_name": "ef",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.30526344680272
+    },
+    {
+        "feature_name": "auth",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.304459991903618
+    },
+    {
+        "feature_name": "ff",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.301052492114284
+    },
+    {
+        "feature_name": "top",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.286945363666384
+    },
+    {
+        "feature_name": "myaccount",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.28664946190361
+    },
+    {
+        "feature_name": "user",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.281436249880372
+    },
+    {
+        "feature_name": "city",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.274787159186575
+    },
+    {
+        "feature_name": "music",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.264027592390229
+    },
+    {
+        "feature_name": "bf",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.261620157070814
+    },
+    {
+        "feature_name": "chase",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.244739302253389
+    },
+    {
+        "feature_name": "appspot",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.241906171639868
+    },
+    {
+        "feature_name": "cd",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.209341487019217
+    },
+    {
+        "feature_name": "tmpl component",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.18758088841344
+    },
+    {
+        "feature_name": "ae",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.186509651031941
+    },
+    {
+        "feature_name": "plugins",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.173039046773642
+    },
+    {
+        "feature_name": "fd",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.154635492172447
+    },
+    {
+        "feature_name": "ipfs",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.147059046115493
+    },
+    {
+        "feature_name": "cz",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.135631324958815
+    },
+    {
+        "feature_name": "tmpl",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.133006095860801
+    },
+    {
+        "feature_name": "cb",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.130472096701001
+    },
+    {
+        "feature_name": "ee",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.092400633577629
+    },
+    {
+        "feature_name": "catid",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.081175902327636
+    },
+    {
+        "feature_name": "contact",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.0783692768535165
+    },
+    {
+        "feature_name": "ea",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.063269252204672
+    },
+    {
+        "feature_name": "wp admin",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 6.020801664947101
+    },
+    {
+        "feature_name": "xyz",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.99822801788395
+    },
+    {
+        "feature_name": "signin",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.986325739398708
+    },
+    {
+        "feature_name": "cc",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.985011966492424
+    },
+    {
+        "feature_name": "ab",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.96179702443682
+    },
+    {
+        "feature_name": "bb",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.946380553351988
+    },
+    {
+        "feature_name": "fb",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.938342767635395
+    },
+    {
+        "feature_name": "mail",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.9193799515334815
+    },
+    {
+        "feature_name": "id itemid",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.87521927432697
+    },
+    {
+        "feature_name": "component",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.873130091612395
+    },
+    {
+        "feature_name": "update",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.857727250207359
+    },
+    {
+        "feature_name": "js",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.81240189234583
+    },
+    {
+        "feature_name": "ad",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.810807386917849
+    },
+    {
+        "feature_name": "cf",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.802325778883126
+    },
+    {
+        "feature_name": "youtube watch",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.764175962462605
+    },
+    {
+        "feature_name": "youtube",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.723658143336906
+    },
+    {
+        "feature_name": "about",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.7200141308953105
+    },
+    {
+        "feature_name": "email",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.7046322022737606
+    },
+    {
+        "feature_name": "article id",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.690243464821661
+    },
+    {
+        "feature_name": "wp includes",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.6668367702820825
+    },
+    {
+        "feature_name": "app",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.6196296011353795
+    },
+    {
+        "feature_name": "watch",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.617657562977008
+    },
+    {
+        "feature_name": "content view",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.60475869157175
+    },
+    {
+        "feature_name": "admin",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.580811942243136
+    },
+    {
+        "feature_name": "account",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.579012112011438
+    },
+    {
+        "feature_name": "view article",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.576148796862102
+    },
+    {
+        "feature_name": "blogspot",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.570735802155645
+    },
+    {
+        "feature_name": "online",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.538438982047933
+    },
+    {
+        "feature_name": "secure",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.538019059027649
+    },
+    {
+        "feature_name": "webhostapp",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.537599312268694
+    },
+    {
+        "feature_name": "people",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.523661643079797
+    },
+    {
+        "feature_name": "and",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.523615660782973
+    },
+    {
+        "feature_name": "session",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.47134574210556
+    },
+    {
+        "feature_name": "option content",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.451128197455391
+    },
+    {
+        "feature_name": "blog",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.440324179134986
+    },
+    {
+        "feature_name": "includes",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.4368188859371225
+    },
+    {
+        "feature_name": "edu",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.355674178346534
+    },
+    {
+        "feature_name": "en wikipedia",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.346580568230758
+    },
+    {
+        "feature_name": "wikipedia org",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.330114417128
+    },
+    {
+        "feature_name": "wikipedia",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.3138777316453565
+    },
+    {
+        "feature_name": "of",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.299699922855409
+    },
+    {
+        "feature_name": "br",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.2990385228680426
+    },
+    {
+        "feature_name": "home",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.283403238888064
+    },
+    {
+        "feature_name": "org wiki",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.2692914407621885
+    },
+    {
+        "feature_name": "category",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.242588476882301
+    },
+    {
+        "feature_name": "wp content",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.226540195272724
+    },
+    {
+        "feature_name": "aspx",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.202106758961591
+    },
+    {
+        "feature_name": "ru",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.186001114602989
+    },
+    {
+        "feature_name": "cmd",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.108176548592328
+    },
+    {
+        "feature_name": "news",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.096169646773699
+    },
+    {
+        "feature_name": "the",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.082085116596213
+    },
+    {
+        "feature_name": "index option",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.0518834821978125
+    },
+    {
+        "feature_name": "itemid",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.043199946243426
+    },
+    {
+        "feature_name": "wiki",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 5.0265312484354965
+    },
+    {
+        "feature_name": "option",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 4.88990691508888
+    },
+    {
+        "feature_name": "ca",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 4.732040621251147
+    },
+    {
+        "feature_name": "view",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 4.7049294436722295
+    },
+    {
+        "feature_name": "content",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 4.4351552743826685
+    },
+    {
+        "feature_name": "wp",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 4.388760541954852
+    },
+    {
+        "feature_name": "en",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 4.240051574212927
+    },
+    {
+        "feature_name": "login",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 4.018445529560065
+    },
+    {
+        "feature_name": "id",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 3.951895085976173
+    },
+    {
+        "feature_name": "org",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 3.5996409196800854
+    },
+    {
+        "feature_name": "index",
+        "feature_type": "tfidf",
+        "feature_importance": NaN,
+        "idf_score": 3.5579783634884605
+    }
+]

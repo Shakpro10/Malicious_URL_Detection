@@ -1,0 +1,16 @@
+{
+    "Dense_Finetuned": {
+        "train": {
+            "accuracy": 0.9272623615155857,
+            "precision": 0.904200418603908,
+            "recall": 0.9228277659350531,
+            "precision_recall_auc": 0.9756715739596871
+        },
+        "test": {
+            "accuracy": 0.9256939993096988,
+            "precision": 0.903107137452124,
+            "recall": 0.9199862433736941,
+            "precision_recall_auc": 0.9746422720908917
+        }
+    }
+}
